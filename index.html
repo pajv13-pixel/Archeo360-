@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ArchaeoVision 360</title>
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:Arial;
+background-image:url("https://upload.wikimedia.org/wikipedia/commons/4/4e/Tikal_Temple_I.jpg");
+background-size:cover;
+background-attachment:fixed;
+color:white;
+}
+
+/* CAPA SELVA */
+.overlay{
+background:rgba(0,40,0,0.85);
+min-height:100vh;
+}
+
+/* MENU */
+nav{
+background:black;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:10;
+}
+
+nav a{
+color:#90ee90;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+font-size:18px;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+/* CUADROS */
+.section{
+max-width:900px;
+margin:60px auto;
+background:rgba(0,0,0,0.70);
+padding:30px;
+border-radius:15px;
+box-shadow:0px 0px 20px black;
+animation:fadeIn 2s;
+}
+
+h1,h2{
+text-align:center;
+color:#90ee90;
+}
+
+.links a{
+display:block;
+margin:10px;
+color:#90ee90;
+text-decoration:none;
+font-size:18px;
+}
+
+.links a:hover{
+color:yellow;
+transform:scale(1.05);
+}
+
+/* SIMBOLOS MAYAS */
+.maya{
+position:fixed;
+font-size:60px;
+opacity:0.25;
+pointer-events:none;
+}
+
+.m1{top:15%; left:15px;}
+.m2{top:40%; right:20px;}
+.m3{bottom:20%; left:25px;}
+.m4{bottom:10%; right:25px;}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#videos">Videos</a>
+<a href="#problema">Problema</a>
+<a href="#importancia">Importancia</a>
+<a href="#general">Objetivo General</a>
+<a href="#especificos">Objetivos Específicos</a>
+</nav>
+
+<!-- INICIO -->
+<div class="section" id="inicio">
+<h1>ArchaeoVision 360</h1>
+<h2>Exploración arqueológica virtual de Guatemala</h2>
+</div>
+
+<!-- VIDEOS -->
+<div class="section" id="videos">
+<h2>Links de videos 360 de arqueología en Youtube</h2>
+
+<div class="links">
+<a href="https://youtu.be/VNsgC2Jsza8?si=ELsS0TbsNyTTAggB" target="_blank">Video 360 - Sitio 1</a>
+<a href="https://youtu.be/VA2elnKhO88?si=JXo5gju9AeT0j54z" target="_blank">Video 360 - Sitio 2</a>
+<a href="https://youtu.be/v3bDMldpaLs?si=uDpK_j-enr9X5r3_" target="_blank">Video 360 - Sitio 3</a>
+<a href="https://youtu.be/fQ3s3I6ihHE?si=HYlnTOn1VzlR9AH1" target="_blank">Video 360 - Sitio 4</a>
+</div>
+</div>
+
+<!-- PROBLEMA -->
+<div class="section" id="problema">
+<h2>Planteamiento del problema</h2>
+<p>
+Muchos sitios arqueológicos de Guatemala son difíciles de visitar debido
+a la distancia, los costos y las limitaciones de acceso, por lo que no
+todas las personas tienen la oportunidad de conocerlos y aprender de su historia.
+</p>
+</div>
+
+<!-- IMPORTANCIA -->
+<div class="section" id="importancia">
+<h2>¿Por qué es importante resolverlo?</h2>
+<p>
+Acercar los sitios arqueológicos fortalece la identidad cultural y permite
+preservar físicamente las ruinas evitando el desgaste por visitas masivas.
+</p>
+</div>
+
+<!-- OBJETIVO GENERAL -->
+<div class="section" id="general">
+<h2>Objetivo General</h2>
+<p>
+Crear una experiencia inmersiva en 3D que permita explorar sitios arqueológicos
+de Guatemala usando lentes hechos con papel y cartón.
+</p>
+</div>
+
+<!-- OBJETIVOS -->
+<div class="section" id="especificos">
+<h2>Objetivos Específicos</h2>
+<ul>
+<li>Diseñar videos arqueológicos en formato 3D accesible.</li>
+<li>Construir lentes caseros de bajo costo.</li>
+<li>Permitir visitas virtuales educativas.</li>
+<li>Promover el cuidado del patrimonio cultural.</li>
+<li>Facilitar acceso educativo inclusivo.</li>
+</ul>
+</div>
+
+<!-- SIMBOLOS MAYAS -->
+<div class="maya m1">𓆣</div>
+<div class="maya m2">𓂀</div>
+<div class="maya m3">𓃭</div>
+<div class="maya m4">𓅓</div>
+
+<!-- SONIDO AMBIENTAL SELVA (SUAVE) -->
+<audio autoplay loop>
+<source src="https://cdn.pixabay.com/audio/2022/03/15/audio_115b9b4c65.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+</body>
+</html>
